@@ -34,7 +34,7 @@ public class bddVarDirection {
     private static void int2BitSet(int i, BitSet bitset, int offset) {
         for (int j = 0; j < IP_PART_LENGTH; j++) {
             if ((i & 1) == 1) {
-                bitset.set(offset + IP_PART_LENGTH - j);
+                bitset.set(offset + IP_PART_LENGTH - 1 - j);
             }
             i >>= 1;
         }
